@@ -28,6 +28,12 @@ By understanding the "cascade functions" of sensory input, we can predict and mi
 
 ---
 
+### 📚 Citation
+If you reference this theory in your research, please cite:
+- Haskin, J. K. (2026). *The Seesaw Board of Thought*. [doi:10.17605/OSF.IO/3XYJ9](https://doi.org/10.17605/OSF.IO/3XYJ9)
+
+---
+
 ### 🔗 DodecaGone Ecosystem
 - **Official Hub:** [DodecaGone Systems](https://github.com/DodecaGoneSystems)
 - **Math Engine:** [Forge Math](https://github.com/DodecaGoneSystems/ForgeMath)
